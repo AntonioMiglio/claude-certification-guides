@@ -2,7 +2,7 @@
 
 ![Certifications](https://img.shields.io/badge/Certifications-5-1F3864?style=flat-square)
 ![Questions](https://img.shields.io/badge/Practice_Questions-390-4ade80?style=flat-square)
-![Pages](https://img.shields.io/badge/Total_Pages-242-lightgrey?style=flat-square)
+![Pages](https://img.shields.io/badge/Total_Pages-224-lightgrey?style=flat-square)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Antonio_Miglio-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://it.linkedin.com/in/antonio-miglio)
 
 Free, original study guides for all five of Anthropic's Claude certifications — built from my own preparation and successful passes. Each guide follows the same structure: domain concepts, a compact principles review, an original mock exam, and fully explained answers.
@@ -13,13 +13,15 @@ Free, original study guides for all five of Anthropic's Claude certifications �
 
 | Certification | Level | Domains | Questions | Pages | Guide |
 |---|---|---|---|---|---|
-| **CCAO-F** | Associate · Foundations | 6 | 80 | 47 | [Open →](./CCAO-F) |
-| **CCDV-F** | Developer · Foundations | 8 | 80 | 49 | [Open →](./CCDV-F) |
-| **CCDV-P** | Developer · Professional | 8 | 75 | 53 | [Open →](./CCDV-P) |
-| **CCAR-F** | Architect · Foundations | 5 | 75 | 41 | [Open →](./CCAR-F) |
-| **CCAR-P** | Architect · Professional | 7 | 80 | 52 | [Open →](./CCAR-P) |
+| **CCAO-F** | Associate · Foundations | 6 | 80 | 45 | [Open →](./CCAO-F) |
+| **CCDV-F** | Developer · Foundations | 8 | 80 | 48 | [Open →](./CCDV-F) |
+| **CCDV-P** | Developer · Professional | 8 | 75 | 42 | [Open →](./CCDV-P) |
+| **CCAR-F** | Architect · Foundations | 5 | 75 | 39 | [Open →](./CCAR-F) |
+| **CCAR-P** | Architect · Professional | 7 | 80 | 50 | [Open →](./CCAR-P) |
 
 All guides reflect the exam versions in force from **7 December 2026** (exam guide v1.1 for CCAO-F, CCDV-F and CCAR-P; CCAR-F and CCDV-P are unchanged).
+
+In every guide, answer positions and option lengths are balanced: the correct answer can't be guessed from its letter or from being the longest option.
 
 Each folder has its own README with the exam's domain weights, format, and a direct download link to the PDF.
 

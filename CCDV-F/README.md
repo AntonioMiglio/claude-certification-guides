@@ -3,11 +3,11 @@
 ![Exam](https://img.shields.io/badge/Exam-CCDV--F-1F3864?style=flat-square)
 ![Level](https://img.shields.io/badge/Level-Developer%20Foundations-2E74B5?style=flat-square)
 ![Questions](https://img.shields.io/badge/Practice_Questions-80-4ade80?style=flat-square)
-![Pages](https://img.shields.io/badge/Pages-49-lightgrey?style=flat-square)
+![Pages](https://img.shields.io/badge/Pages-48-lightgrey?style=flat-square)
 
 Complete, original study guide for Anthropic's **Claude Certified Developer – Foundations** exam — built from my own preparation and successful pass.
 
-> **Updated for exam guide v1.1** — exams taken from 7 December 2026: 70 items (60 scored), new domain weights. Answer positions are balanced across A–E.
+> **Updated for exam guide v1.1** — exams taken from 7 December 2026: 70 items (60 scored), new domain weights. Answer positions and option lengths are balanced, so the right answer can't be guessed from its letter or its length.
 
 📥 **[Download the PDF](./Claude%20Certified%20Developer%20-%20Foundations%20Study%20Guide%20%28CCDV-F%29.pdf)**
 
@@ -30,7 +30,7 @@ Complete, original study guide for Anthropic's **Claude Certified Developer – 
 
 ---
 
-## What's Inside (49 pages)
+## What's Inside (48 pages)
 
 - **Part 1 — Foundations:** key concepts for each of the 8 domains, with official weights
 - **Part 2 — Compact Guide:** 32 principles to remember, quick to review before the exam

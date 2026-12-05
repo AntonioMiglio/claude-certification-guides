@@ -3,10 +3,12 @@
 ![Exam](https://img.shields.io/badge/Exam-CCDV--P-1F3864?style=flat-square)
 ![Level](https://img.shields.io/badge/Level-Developer%20Professional-2E74B5?style=flat-square)
 ![Questions](https://img.shields.io/badge/Practice_Questions-75-4ade80?style=flat-square)
-![Pages](https://img.shields.io/badge/Pages-53-lightgrey?style=flat-square)
+![Pages](https://img.shields.io/badge/Pages-42-lightgrey?style=flat-square)
 ![Pass Score](https://img.shields.io/badge/Pass_Score-720%2F1000-4ade80?style=flat-square)
 
 Complete, original study guide for Anthropic's **Claude Certified Developer – Professional** exam — the production-operations step after CCDV-F: running Claude systems at scale and keeping them reliable, safe, observable and affordable.
+
+> Answer positions and option lengths are balanced, so the right answer can't be guessed from its letter or its length.
 
 📥 **[Download the PDF](./Claude%20Certified%20Developer%20-%20Professional%20Study%20Guide%20%28CCDV-P%29.pdf)**
 
@@ -29,7 +31,7 @@ Complete, original study guide for Anthropic's **Claude Certified Developer – 
 
 ---
 
-## What's Inside (53 pages)
+## What's Inside (42 pages)
 
 - **Part 1 — Foundations:** key concepts for each of the 8 domains, with official weights
 - **Part 2 — Compact Guide:** 32 principles to remember, quick to review before the exam
