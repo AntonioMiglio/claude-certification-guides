@@ -44,10 +44,10 @@ None of these are real exam questions. The content of every Claude certification
 
 ## Author
 
-**Antonio Miglio** — Enterprise Architect
+**Antonio Miglio** — AI & Enterprise Architect
 
 🔗 [Connect with me on LinkedIn](https://it.linkedin.com/in/antonio-miglio) — feedback, corrections and suggestions on the guides are welcome.
 
 ---
 
-Built by [Antonio Miglio](https://it.linkedin.com/in/antonio-miglio) · Powered by Claude
+Built by [Antonio Miglio](https://it.linkedin.com/in/antonio-miglio)
