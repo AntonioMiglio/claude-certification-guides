@@ -43,4 +43,4 @@ These are original practice questions, written from the exam's public guide and 
 
 ---
 
-Part of a complete set covering all four Claude certifications → [see the main repo](..)
+Built by [Antonio Miglio](https://it.linkedin.com/in/antonio-miglio) · Part of a complete set covering all five Claude certifications → [see the main repo](..)

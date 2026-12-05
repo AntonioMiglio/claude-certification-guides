@@ -3,7 +3,7 @@
 ![Exam](https://img.shields.io/badge/Exam-CCAR--F-1F3864?style=flat-square)
 ![Level](https://img.shields.io/badge/Level-Architect%20Foundations-2E74B5?style=flat-square)
 ![Questions](https://img.shields.io/badge/Practice_Questions-75-4ade80?style=flat-square)
-![Pages](https://img.shields.io/badge/Pages-40-lightgrey?style=flat-square)
+![Pages](https://img.shields.io/badge/Pages-41-lightgrey?style=flat-square)
 ![Pass Score](https://img.shields.io/badge/Pass_Score-720%2F1000-4ade80?style=flat-square)
 
 Complete, original study guide for Anthropic's **Claude Certified Architect – Foundations** exam — built from my own preparation and successful pass.
@@ -26,7 +26,7 @@ Complete, original study guide for Anthropic's **Claude Certified Architect – 
 
 ---
 
-## What's Inside (40 pages)
+## What's Inside (41 pages)
 
 - **Part 1 — Foundations:** key concepts for each of the 5 domains, with official weights
 - **Part 2 — Compact Guide:** 20 principles to remember, quick to review before the exam
@@ -41,4 +41,4 @@ These are original practice questions, written from the exam's public guide and 
 
 ---
 
-Part of a complete set covering all four Claude certifications → [see the main repo](..)
+Built by [Antonio Miglio](https://it.linkedin.com/in/antonio-miglio) · Part of a complete set covering all five Claude certifications → [see the main repo](..)
