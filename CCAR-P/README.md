@@ -3,7 +3,7 @@
 ![Exam](https://img.shields.io/badge/Exam-CCAR--P-1F3864?style=flat-square)
 ![Level](https://img.shields.io/badge/Level-Architect%20Professional-2E74B5?style=flat-square)
 ![Questions](https://img.shields.io/badge/Practice_Questions-78-4ade80?style=flat-square)
-![Pages](https://img.shields.io/badge/Pages-45-lightgrey?style=flat-square)
+![Pages](https://img.shields.io/badge/Pages-46-lightgrey?style=flat-square)
 ![Pass Score](https://img.shields.io/badge/Pass_Score-720%2F1000-4ade80?style=flat-square)
 
 Complete, original study guide for Anthropic's **Claude Certified Architect – Professional** exam — built from my own preparation and successful pass.
@@ -28,7 +28,7 @@ Complete, original study guide for Anthropic's **Claude Certified Architect – 
 
 ---
 
-## What's Inside (45 pages)
+## What's Inside (46 pages)
 
 - **Part 1 — Foundations:** key concepts for each of the 7 domains, with official weights
 - **Part 2 — Compact Guide:** 28 principles to remember, quick to review before the exam
