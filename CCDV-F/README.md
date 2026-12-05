@@ -2,10 +2,12 @@
 
 ![Exam](https://img.shields.io/badge/Exam-CCDV--F-1F3864?style=flat-square)
 ![Level](https://img.shields.io/badge/Level-Developer%20Foundations-2E74B5?style=flat-square)
-![Questions](https://img.shields.io/badge/Practice_Questions-73-4ade80?style=flat-square)
-![Pages](https://img.shields.io/badge/Pages-44-lightgrey?style=flat-square)
+![Questions](https://img.shields.io/badge/Practice_Questions-80-4ade80?style=flat-square)
+![Pages](https://img.shields.io/badge/Pages-49-lightgrey?style=flat-square)
 
 Complete, original study guide for Anthropic's **Claude Certified Developer – Foundations** exam — built from my own preparation and successful pass.
+
+> **Updated for exam guide v1.1** — exams taken from 7 December 2026: 70 items (60 scored), new domain weights. Answer positions are balanced across A–E.
 
 📥 **[Download the PDF](./Claude%20Certified%20Developer%20-%20Foundations%20Study%20Guide%20%28CCDV-F%29.pdf)**
 
@@ -15,24 +17,24 @@ Complete, original study guide for Anthropic's **Claude Certified Developer – 
 
 | Domain | Topic | Weight |
 |---|---|---|
-| 1 | Agents and Workflows | 14.7% |
-| 2 | Applications and Integration | 33.1% |
-| 3 | Claude Code | 3.1% |
-| 4 | Eval, Testing, and Debugging | 2.6% |
-| 5 | Model Selection and Optimization | 16.8% |
-| 6 | Prompt and Context Engineering | 11.0% |
-| 7 | Security and Safety | 8.1% |
-| 8 | Tools and MCPs | 10.6% |
+| 1 | Agents and Workflows | 17% |
+| 2 | Applications and Integration | 20% |
+| 3 | Claude Code | 8% |
+| 4 | Eval, Testing, and Debugging | 10% |
+| 5 | Model Selection and Optimization | 12% |
+| 6 | Prompt and Context Engineering | 15% |
+| 7 | Security and Safety | 8% |
+| 8 | Tools and MCP | 10% |
 
-**Format:** 53 single-answer questions · Scaled score 100–1,000
+**Format (from 7 Dec 2026):** 70 scenario-based items (60 scored) · 120 minutes · multiple choice, some items ask for more than one answer · Scaled score 100–1,000 · **Pass: 720**
 
 ---
 
-## What's Inside (44 pages)
+## What's Inside (49 pages)
 
 - **Part 1 — Foundations:** key concepts for each of the 8 domains, with official weights
-- **Part 2 — Compact Guide:** 28 principles to remember, quick to review before the exam
-- **Part 3 — Mock Exam:** 73 original questions (53 core, in blueprint proportions, + 20 bonus)
+- **Part 2 — Compact Guide:** 32 principles to remember, quick to review before the exam
+- **Part 3 — Mock Exam:** 80 original questions (60 core, in blueprint proportions, + 20 bonus)
 - **Part 4 — Answers and Explanations:** full reasoning for every correct answer, and why the others don't hold up
 
 ---

@@ -2,11 +2,13 @@
 
 ![Exam](https://img.shields.io/badge/Exam-CCAR--P-1F3864?style=flat-square)
 ![Level](https://img.shields.io/badge/Level-Architect%20Professional-2E74B5?style=flat-square)
-![Questions](https://img.shields.io/badge/Practice_Questions-78-4ade80?style=flat-square)
-![Pages](https://img.shields.io/badge/Pages-46-lightgrey?style=flat-square)
+![Questions](https://img.shields.io/badge/Practice_Questions-80-4ade80?style=flat-square)
+![Pages](https://img.shields.io/badge/Pages-52-lightgrey?style=flat-square)
 ![Pass Score](https://img.shields.io/badge/Pass_Score-720%2F1000-4ade80?style=flat-square)
 
 Complete, original study guide for Anthropic's **Claude Certified Architect – Professional** exam — built from my own preparation and successful pass.
+
+> **Updated for exam guide v1.1** — exams taken from 7 December 2026: 70 items (60 scored), new domain weights. Answer positions are balanced across A–E.
 
 📥 **[Download the PDF](./Claude%20Certified%20Architect%20-%20Professional%20Study%20Guide%20%28CCAR-P%29.pdf)**
 
@@ -16,23 +18,23 @@ Complete, original study guide for Anthropic's **Claude Certified Architect – 
 
 | Domain | Topic | Weight |
 |---|---|---|
-| 1 | Solution Design and Architecture | 17% |
+| 1 | Solution Design and Architecture | 18% |
 | 2 | Claude Models, Prompting, and Context Engineering | 13% |
-| 3 | Integration | 19% |
-| 4 | Evaluation, Testing, and Optimisation | 16% |
-| 5 | Governance, Safety, and Risk Management | 14% |
-| 6 | Stakeholder Communication and Lifecycle Management | 14% |
-| 7 | Developer Productivity and Operational Enablement | 7% |
+| 3 | Integration | 21% |
+| 4 | Evaluation, Testing, and Optimization | 17% |
+| 5 | Governance, Safety, and Risk Management | 16% |
+| 6 | Stakeholder Communication and Lifecycle Management | 7% |
+| 7 | Developer Productivity and Operational Enablement | 8% |
 
-**Format:** 63 items · 120 minutes · Scaled score 100–1,000 · **Pass: 720**
+**Format (from 7 Dec 2026):** 70 scenario-based items (60 scored) · 120 minutes · multiple choice, some items ask for more than one answer · Scaled score 100–1,000 · **Pass: 720**
 
 ---
 
-## What's Inside (46 pages)
+## What's Inside (52 pages)
 
 - **Part 1 — Foundations:** key concepts for each of the 7 domains, with official weights
-- **Part 2 — Compact Guide:** 28 principles to remember, quick to review before the exam
-- **Part 3 — Mock Exam:** 78 original questions (63 core, in blueprint proportions, + 15 bonus)
+- **Part 2 — Compact Guide:** 32 principles to remember, quick to review before the exam
+- **Part 3 — Mock Exam:** 80 original questions (60 core, in blueprint proportions, + 20 bonus)
 - **Part 4 — Answers and Explanations:** full reasoning for every correct answer, and why the others don't hold up
 
 ---
